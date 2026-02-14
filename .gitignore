@@ -1,0 +1,6 @@
+output/
+data/raw/
+data/processed/
+data/llm_scores/
+__pycache__/
+.DS_Store
